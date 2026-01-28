@@ -1,0 +1,30 @@
+import pgzrun
+import random
+WIDTH=500
+HEIGHT=500
+TITLE="Screen"
+
+def draw():
+    r=random.randint(1, 255)
+    g=25
+    b=255
+
+    width=WIDTH-100
+    height=HEIGHT-470
+    rect1=Rect((50, 40), (width, height))
+    rect2=Rect((20, 100), (width, height))
+    rect3=Rect((10, 400), (width, height))
+
+    screen.draw.text("Rectangle", (50, 20), color="Yellow")
+    screen.draw.rect(rect1, (r, g, b)) # hollow rectangle
+    screen.draw.text("Filled rectangle:", (30, 70), color="Yellow")
+    screen.draw.filled_rect(rect2, (r, g, b)) # filled rectangle
+    
+                        #x,y    raidus   r, g, b
+    screen.draw.circle((70, 220), 50, (220, 150, 80))#hollow circle
+    screen.draw.filled_circle((190, 220), 50, (220, 150, 80))#filled circle
+
+    screen.draw.textbox("I am a text box", (rect3))
+
+
+pgzrun.go()
